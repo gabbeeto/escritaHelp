@@ -1,0 +1,224 @@
+  /* ── Minimal, PDF‑friendly, mobile‑ready CSS ── */
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1rem;
+    line-height: 1.55;
+    color: #000;
+    background: #fff;
+    margin: 0 auto;
+    padding: 1.2em 1em 3em;
+    max-width: 52em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.25;
+    margin: 1.6em 0 0.5em;
+    page-break-after: avoid;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+    margin-top: 0;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+    border-bottom: 1px solid #000;
+    padding-bottom: 0.15em;
+  }
+
+  h3 {
+    font-size: 1.12rem;
+  }
+
+  h4 {
+    font-size: 1rem;
+    font-style: italic;
+  }
+
+  p {
+    margin: 0.55em 0;
+  }
+
+  ul,
+  ol {
+    margin: 0.5em 0 0.8em;
+    padding-left: 1.4em;
+  }
+
+  li {
+    margin: 0.3em 0;
+  }
+
+  em {
+    font-style: italic;
+  }
+
+  b,
+  strong {
+    font-weight: 700;
+  }
+
+  a {
+    color: #000;
+  }
+
+  .ipa {
+    font-family: "Courier New", monospace;
+    font-size: 0.92em;
+  }
+
+  .muted {
+    color: #444;
+    font-size: 0.94em;
+  }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 0.8em 0;
+  }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.94em;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+
+  th,
+  td {
+    border: 1px solid #888;
+    padding: 0.4em 0.55em;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    font-weight: 700;
+  }
+
+  /* Callouts — no background, just a left rule */
+  .note,
+  .tip {
+    border-left: 3px solid #777;
+    padding: 0.25em 0 0.25em 0.9em;
+    margin: 0.9em 0;
+  }
+
+  .tip {
+    border-left-color: #333;
+  }
+
+  /* Example lists */
+  ul.ex {
+    list-style-type: none;
+    padding-left: 0;
+  }
+
+  ul.ex>li {
+    padding-left: 1.1em;
+    text-indent: -1.1em;
+  }
+
+  ul.ex>li::before {
+    content: "– ";
+  }
+
+  /* Section breaks for print */
+  section {
+    page-break-inside: auto;
+  }
+
+  .keep {
+    page-break-inside: avoid;
+  }
+
+  /* Table of contents */
+  .toc {
+    margin: 1em 0 2em;
+  }
+
+  .toc ol {
+    margin: 0.3em 0;
+  }
+
+  .toc a {
+    text-decoration: none;
+  }
+
+  /* Print adjustments */
+  @media print {
+    body {
+      font-size: 10.5pt;
+      padding: 0;
+      max-width: none;
+    }
+
+    h1 {
+      font-size: 16pt;
+    }
+
+    h2 {
+      font-size: 13pt;
+    }
+
+    h3 {
+      font-size: 11.5pt;
+    }
+
+    .toc {
+      page-break-after: always;
+    }
+
+    .table-wrap {
+      overflow: visible;
+    }
+
+    table {
+      font-size: 9pt;
+    }
+
+    a {
+      color: #000;
+      text-decoration: none;
+    }
+  }
+
+  /* Small screens */
+  @media (max-width: 30em) {
+    body {
+      font-size: 0.96rem;
+      padding: 0.9em 0.75em 2.5em;
+    }
+
+    h1 {
+      font-size: 1.45rem;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+    }
+
+    table {
+      font-size: 0.86em;
+    }
+
+    th,
+    td {
+      padding: 0.3em 0.4em;
+    }
+  }
